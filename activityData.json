@@ -1,0 +1,220 @@
+[ 
+
+  { date: "2025-09-07", activities: [ 
+      { name: "Work", value: 0 }, 
+      { name: "Exercise", value: 60 }, 
+      { name: "Leisure", value: 120 }, 
+      { name: "Other", value: 20 } 
+    ] 
+  }, 
+
+  { date: "2025-09-08", activities: [ 
+      { name: "Work", value: 480}, 
+      { name: "Exercise", value: 30 }, 
+      { name: "Leisure", value: 90 }, 
+      { name: "Other", value: 60 } 
+    ] 
+  }, 
+
+  { date: "2025-09-09", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 45 }, 
+      { name: "Leisure", value: 150 }, 
+      { name: "Other", value: 75 } 
+    ]
+  }, 
+
+  { date: "2025-09-10", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 40 }, 
+      { name: "Leisure", value: 120 }, 
+      { name: "Other", value: 70 } 
+    ] 
+  }, 
+
+  { date: "2025-09-11", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 50 }, 
+      { name: "Leisure", value: 100 }, 
+      { name: "Other", value: 60 } 
+    ] 
+  }, 
+
+  { date: "2025-09-12", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 80 }, 
+      { name: "Leisure", value: 130 }, 
+      { name: "Other", value: 60 } 
+    ] 
+  }, 
+
+  { date: "2025-09-13", activities: [ 
+      { name: "Work", value: 0 }, 
+      { name: "Exercise", value: 60 }, 
+      { name: "Leisure", value: 200 }, 
+      { name: "Other", value: 50 } 
+    ] 
+  }, 
+
+  { date: "2025-09-14", activities: [ 
+      { name: "Work", value: 0 }, 
+      { name: "Exercise", value: 45 }, 
+      { name: "Leisure", value: 260 }, 
+      { name: "Other", value: 55 } 
+    ] 
+  }, 
+
+  { date: "2025-09-15", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 30 }, 
+      { name: "Leisure", value: 100 }, 
+      { name: "Other", value: 40 } 
+    ] 
+  }, 
+
+  {  date: "2025-09-16", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 50 }, 
+      { name: "Leisure", value: 120 }, 
+      { name: "Other", value: 70 } 
+    ] 
+  }, 
+
+  { date: "2025-09-17", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 60 }, 
+      { name: "Leisure", value: 160 }, 
+      { name: "Other", value: 80 } 
+    ] 
+  }, 
+
+  {  date: "2025-09-18", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 55 }, 
+      { name: "Leisure", value: 130 }, 
+      { name: "Other", value: 65 } 
+    ] 
+  }, 
+
+  { date: "2025-09-19", activities: [ 
+      { name: "Work", value: 480 }, 
+      { name: "Exercise", value: 90 }, 
+      { name: "Leisure", value: 140 }, 
+      { name: "Other", value: 50 } 
+    ] 
+  }, 
+
+  { date: "2025-09-20", activities: [ 
+      { name: "Work", value: 0 }, 
+      { name: "Exercise", value: 70 }, 
+      { name: "Leisure", value: 250 }, 
+      { name: "Other", value: 30 } 
+    ] 
+  },
+
+  { date: "2025-09-21", activities: [
+      { name: "Work", value: 0 },
+      { name: "Exercise", value: 30 }, 
+      { name: "Leisure", value: 300 },
+      { name: "Other", value: 40 }
+  ]},
+
+  { date: "2025-09-22", activities: [
+      { name: "Work", value: 510 },
+      { name: "Exercise", value: 20 },
+      { name: "Leisure", value: 90 },
+      { name: "Other", value: 50 }
+  ]},
+
+  { date: "2025-09-23", activities: [
+      { name: "Work", value: 480 },
+      { name: "Exercise", value: 60 },
+      { name: "Leisure", value: 120 },
+      { name: "Other", value: 50 }
+  ]},
+
+  { date: "2025-09-24", activities: [
+      { name: "Work", value: 450 },
+      { name: "Exercise", value: 0 },
+      { name: "Leisure", value: 180 },
+      { name: "Other", value: 90 }
+  ]},
+
+  { date: "2025-09-25", activities: [
+      { name: "Work", value: 540 }, 
+      { name: "Exercise", value: 40 },
+      { name: "Leisure", value: 100 },
+      { name: "Other", value: 50 }
+  ]},
+
+  { date: "2025-09-26", activities: [
+      { name: "Work", value: 480 },
+      { name: "Exercise", value: 90 },
+      { name: "Leisure", value: 120 },
+      { name: "Other", value: 60 }
+  ]},
+
+  { date: "2025-09-27", activities: [
+      { name: "Work", value: 0 },
+      { name: "Exercise", value: 120 }, 
+      { name: "Leisure", value: 200 },
+      { name: "Other", value: 80 } 
+  ]},
+
+  { date: "2025-09-28", activities: [
+      { name: "Work", value: 0 },
+      { name: "Exercise", value: 45 },
+      { name: "Leisure", value: 250 },
+      { name: "Other", value: 65 }
+  ]},
+
+  { date: "2025-09-29", activities: [
+      { name: "Work", value: 480 },
+      { name: "Exercise", value: 30 },
+      { name: "Leisure", value: 100 },
+      { name: "Other", value: 60 }
+  ]},
+
+  { date: "2025-09-30", activities: [
+      { name: "Work", value: 460 },
+      { name: "Exercise", value: 50 },
+      { name: "Leisure", value: 140 },
+      { name: "Other", value: 70 }
+  ]},
+
+  { date: "2025-10-01", activities: [
+      { name: "Work", value: 480 },
+      { name: "Exercise", value: 60 },
+      { name: "Leisure", value: 160 },
+      { name: "Other", value: 70 }
+  ]},
+
+  { date: "2025-10-02", activities: [
+      { name: "Work", value: 520 },
+      { name: "Exercise", value: 55 },
+      { name: "Leisure", value: 110 },
+      { name: "Other", value: 50 }
+  ]},
+
+  { date: "2025-10-03", activities: [
+      { name: "Work", value: 480 },
+      { name: "Exercise", value: 90 },
+      { name: "Leisure", value: 140 },
+      { name: "Other", value: 40 }
+  ]},
+
+  { date: "2025-10-04", activities: [
+      { name: "Work", value: 0 },
+      { name: "Exercise", value: 70 },
+      { name: "Leisure", value: 260 },
+      { name: "Other", value: 50 }
+  ]},
+
+  { date: "2025-10-05", activities: [
+      { name: "Work", value: 0 },
+      { name: "Exercise", value: 20 }, 
+      { name: "Leisure", value: 300 },
+      { name: "Other", value: 60 }
+  ]}
+
+]; 
